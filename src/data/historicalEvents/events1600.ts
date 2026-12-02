@@ -68,6 +68,7 @@ export const EVENTS_PAGE_C: HistoricalEvent[] = [
       body:
         "1618년 보헤미아의 개신교 귀족들이 가톨릭계 합스부르크 왕가의 통치에 반발하여 프라하 창문 투척 사건을 일으켰다. 이를 계기로 30년 전쟁이 시작되었다.",
     },
+    description: "",
     warChronology: {
       phases: [
         { period: "1618–1625", label: "보헤미아·팔츠 단계" },

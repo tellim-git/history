@@ -68,6 +68,7 @@ function FramedImage({
   src,
   clipId,
   palette,
+  frameStyle,
 }: {
   x: number;
   y: number;

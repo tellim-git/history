@@ -6,5 +6,4 @@ export const mapMarkersByPage: MapMarkersByPage = {
   b: [],
   c: [],
   d: [],
-  e: [],
 };
