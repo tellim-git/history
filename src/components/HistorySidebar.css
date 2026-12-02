@@ -1,0 +1,17 @@
+.history-sidebar {
+  flex: 1;
+  background: var(--sidebar-bg);
+  border-radius: var(--sidebar-radius);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  color: var(--sidebar-text-primary);
+  transition: var(--theme-transition);
+}
+
+.sidebar-content-slot {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}

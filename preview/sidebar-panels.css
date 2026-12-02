@@ -1,0 +1,791 @@
+.history-sidebar__scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--border-gold) 60%, transparent) transparent;
+}
+
+.history-sidebar__scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.history-sidebar__scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--border-gold) 55%, transparent);
+  border-radius: 4px;
+}
+
+.sidebar-panel {
+  animation: sidebar-fade-in 0.25s ease;
+}
+
+@keyframes sidebar-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.sidebar-eyebrow {
+  margin: 0 0 6px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--sidebar-text-muted);
+  text-transform: uppercase;
+}
+
+.sidebar-era-year {
+  margin: 0 0 10px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 3.25rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-overview-title {
+  margin: 0 0 6px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-overview-subtitle {
+  margin: 0 0 14px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.92rem;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: color-mix(in srgb, var(--sidebar-text-muted) 78%, var(--sidebar-text-primary));
+}
+
+.sidebar-overview-lead {
+  margin: 0 0 12px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-overview-body {
+  margin: 0;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--sidebar-text-primary);
+  opacity: 0.85;
+}
+
+.sidebar-overview-body--follow {
+  margin-top: 0.85rem;
+}
+
+.sidebar-overview-hint {
+  margin: 1.15rem 0 0;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--sidebar-text-muted);
+  opacity: 0.82;
+}
+
+.sidebar-ornament-rule {
+  width: 100%;
+  height: 1px;
+  margin: 0 0 16px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-gold) 20%,
+    var(--accent-gold) 50%,
+    var(--border-gold) 80%,
+    transparent
+  );
+  opacity: 0.75;
+}
+
+.sidebar-ornament-rule--medieval::before {
+  content: "✦";
+  display: block;
+  text-align: center;
+  font-size: 0.5rem;
+  color: var(--accent-gold);
+  margin-bottom: 6px;
+  line-height: 1;
+}
+
+.sidebar-ornament-rule--renaissance::before {
+  content: "◆";
+  display: block;
+  text-align: center;
+  font-size: 0.5rem;
+  color: var(--accent-gold);
+  margin-bottom: 6px;
+  line-height: 1;
+}
+
+.sidebar-ornament-rule--rococo::before {
+  content: "❧";
+  display: block;
+  text-align: center;
+  font-size: 0.65rem;
+  color: var(--accent-gold);
+  margin-bottom: 6px;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+.sidebar-event-subtitle {
+  margin: 0 0 8px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-event-year {
+  margin: 0 0 4px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 3.25rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-event-year-context {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-kr);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-event-secondary-title {
+  margin: -4px 0 10px;
+  font-family: var(--font-kr);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-principle-emphasis {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  white-space: pre-line;
+}
+
+.sidebar-location-callout {
+  margin-top: 4px;
+}
+
+.sidebar-location-row {
+  margin: 0 0 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sidebar-location-label {
+  font-family: var(--font-kr);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-war-chronology {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 10px;
+  margin: 0 0 14px;
+}
+
+.sidebar-war-chronology__item {
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 35%, transparent);
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--sidebar-bg) 88%, #f5e8c0);
+}
+
+.sidebar-war-chronology__period {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold);
+}
+
+.sidebar-war-chronology__label {
+  margin: 0;
+  font-size: 0.78rem;
+}
+
+.sidebar-war-chronology--vertical {
+  grid-template-columns: 1fr;
+}
+
+.sidebar-policy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 4px;
+}
+
+.sidebar-policy-card {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 32%, transparent);
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--sidebar-bg) 90%, #f5e8c0);
+}
+
+.sidebar-policy-card__title {
+  margin: 0 0 6px;
+  font-family: var(--font-kr);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.sidebar-policy-card__year {
+  font-weight: 500;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-policy-card__note {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-keyword-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sidebar-keyword-tag {
+  font-family: var(--font-kr);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 2px;
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 45%, transparent);
+  background: color-mix(in srgb, var(--accent-gold) 12%, var(--sidebar-bg));
+}
+
+.sidebar-person-archive-person-title {
+  margin-top: 4px;
+}
+
+.sidebar-concept-callout .sidebar-prose {
+  font-weight: 600;
+}
+
+.sidebar-event-title {
+  margin: 12px 0 6px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #4a2832;
+}
+
+.sidebar-event-person {
+  margin: 0 0 12px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-event-war-period {
+  margin: 0 0 12px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.8125rem;
+  color: var(--sidebar-text-muted);
+  letter-spacing: 0.02em;
+}
+
+.sidebar-event-war-period span {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+}
+
+.sidebar-rival-houses {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0 0 6px;
+}
+
+.sidebar-house-card {
+  padding: 12px 10px;
+  border: 1px solid color-mix(in srgb, var(--border-gold) 75%, transparent);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.sidebar-house-card--lancaster {
+  background: color-mix(in srgb, #8b2e3a 12%, var(--sidebar-bg));
+}
+
+.sidebar-house-card--york {
+  background: color-mix(in srgb, #f3ede0 55%, var(--sidebar-bg));
+}
+
+.sidebar-house-rose {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 8px;
+}
+
+.sidebar-house-name {
+  margin: 0 0 4px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-house-name-en {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.75rem;
+  font-style: italic;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-war-factions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+
+.sidebar-faction-card {
+  padding: 12px 10px 10px;
+  border: 1px solid color-mix(in srgb, var(--border-gold) 70%, transparent);
+  border-radius: 4px;
+  text-align: left;
+}
+
+.sidebar-faction-card--primary {
+  background: color-mix(in srgb, var(--accent-gold) 10%, var(--sidebar-bg));
+}
+
+.sidebar-faction-card--secondary {
+  background: color-mix(in srgb, #5a6d8c 14%, var(--sidebar-bg));
+}
+
+.sidebar-faction-name {
+  margin: 0 0 8px;
+  font-family: "Noto Serif KR", serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+  line-height: 1.35;
+}
+
+.sidebar-faction-name-en {
+  display: block;
+  margin-top: 2px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: var(--sidebar-text-muted);
+  letter-spacing: 0.04em;
+}
+
+.sidebar-faction-nations {
+  margin: 0;
+  padding: 0 0 0 1.05rem;
+  font-family: "Noto Serif KR", serif;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--sidebar-text-primary);
+  opacity: 0.92;
+}
+
+.sidebar-faction-note {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-treaty-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.sidebar-treaty-card {
+  margin: 0;
+}
+
+.sidebar-treaty-title {
+  margin: 0 0 8px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-patronage-callout {
+  margin: 0 0 4px;
+  padding: 12px 14px;
+  background: color-mix(in srgb, var(--sidebar-bg) 82%, #b8a080 18%);
+  border: 1px solid color-mix(in srgb, var(--border-gold) 70%, transparent);
+  border-radius: 4px;
+}
+
+.sidebar-patronage-callout .sidebar-section-heading {
+  margin-bottom: 8px;
+}
+
+.sidebar-patronage-callout .sidebar-prose {
+  font-size: 0.85rem;
+}
+
+.sidebar-key-figures-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-key-figures-divider {
+  border: none;
+  border-top: 1px solid color-mix(in srgb, var(--border-gold) 50%, transparent);
+  margin: 10px 0;
+}
+
+.sidebar-key-figure-name {
+  margin: 0 0 6px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-key-figure-name-en {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 0.8125rem;
+  color: var(--sidebar-text-muted);
+  margin-left: 4px;
+}
+
+.sidebar-key-figures .sidebar-prose {
+  font-size: 0.85rem;
+}
+
+.sidebar-gold-divider {
+  border: none;
+  border-top: 1px solid color-mix(in srgb, var(--border-gold) 45%, var(--divider));
+  margin: 14px 0;
+}
+
+.sidebar-section-heading {
+  margin: 0 0 10px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-prose {
+  margin: 0;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: var(--sidebar-text-primary);
+  white-space: pre-line;
+}
+
+.sidebar-provisions-list {
+  margin: 0 0 4px;
+  padding-left: 1.15rem;
+  list-style-type: disc;
+}
+
+.sidebar-provisions-list .sidebar-prose {
+  margin: 0 0 6px;
+}
+
+.sidebar-person-archive-main-title {
+  margin: 8px 0 4px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-person-archive-main-title-en {
+  margin: 0 0 10px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-person-archive-profile {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 12px;
+  align-items: start;
+  margin-top: 4px;
+}
+
+.sidebar-person-archive-portrait-figure {
+  margin: 0;
+  width: 72px;
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+.sidebar-person-archive-illustration-figure {
+  border: none;
+  background: transparent;
+}
+
+.sidebar-person-archive-illustration-svg {
+  display: block;
+  overflow: visible;
+}
+
+.sidebar-person-archive-portrait-img {
+  display: block;
+  width: 72px;
+  height: 96px;
+  min-width: 72px;
+  min-height: 96px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1.5px solid var(--border-gold);
+  outline: 1px solid color-mix(in srgb, var(--accent-gold) 70%, #59432e);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #59432e 40%, transparent);
+  background: #1a1410;
+}
+
+.sidebar-person-archive-name {
+  margin: 0 0 2px;
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.sidebar-person-archive-name-en {
+  margin: 0 0 10px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-person-archive-facts {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.sidebar-person-archive-facts div {
+  margin-bottom: 6px;
+}
+
+.sidebar-person-archive-facts dt {
+  font-weight: 600;
+  color: var(--sidebar-text-muted);
+  font-size: 0.75rem;
+}
+
+.sidebar-person-archive-facts dd {
+  margin: 2px 0 0;
+}
+
+.sidebar-idea-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-idea-cards--stacked {
+  gap: 10px;
+}
+
+.sidebar-idea-cards--stacked .sidebar-idea-card {
+  background: color-mix(in srgb, var(--sidebar-bg) 82%, #5a6d8c 18%);
+}
+
+.sidebar-idea-card {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--sidebar-bg) 78%, #8a7d5c 22%);
+  border: 1px solid color-mix(in srgb, var(--border-gold) 55%, transparent);
+}
+
+.sidebar-idea-card__title {
+  margin: 0 0 6px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+}
+
+.sidebar-back-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border-gold);
+  border-radius: 4px;
+  background: transparent;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--sidebar-text-primary);
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.sidebar-back-btn:hover {
+  background: color-mix(in srgb, var(--border-gold) 12%, transparent);
+}
+
+.sidebar-artwork-gold-frame {
+  padding: 7px;
+  border-radius: 2px;
+  background: linear-gradient(145deg, #e2c88e 0%, #c5a063 42%, #9a7a42 100%);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #f5e6c8 65%, transparent), 0 2px 8px rgba(32, 22, 16, 0.2);
+}
+
+.sidebar-artwork-gold-frame--baroque {
+  background: linear-gradient(145deg, #c9a24e 0%, #b08a3c 40%, #6e5528 100%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, #d4b060 50%, transparent),
+    0 3px 10px rgba(20, 14, 10, 0.28);
+}
+
+.sidebar-artwork-gold-frame--rococo {
+  background: linear-gradient(145deg, #f0e6c8 0%, #d4b878 42%, #b89a58 100%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, #f5ecd8 72%, transparent),
+    inset 0 0 0 4px color-mix(in srgb, #e8d4a8 35%, transparent),
+    0 2px 9px rgba(36, 28, 20, 0.22);
+}
+
+.sidebar-artwork-gold-frame__mat {
+  padding: 4px;
+  background: linear-gradient(180deg, #2a2218, #1a1410);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #c5a063 45%, transparent);
+}
+
+.sidebar-artwork-gold-frame__img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #14100c;
+}
+
+.sidebar-artwork-frame-figure,
+.sidebar-artwork-sculpture-figure {
+  margin: 0.4rem 0 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-artwork-sculpture-img {
+  display: block;
+  width: min(72%, 220px);
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.sidebar-artwork-sculpture-pedestal {
+  display: block;
+  width: min(56%, 160px);
+  height: 10px;
+  margin-top: 6px;
+  background: linear-gradient(180deg, #f3ede0, #e0d6c8);
+  border: 1px solid color-mix(in srgb, var(--border-gold) 55%, #8a7058);
+  border-radius: 1px;
+}
+
+.sidebar-artwork-facts {
+  display: grid;
+  gap: 0.45rem 0.75rem;
+  margin: 0.35rem 0 0;
+  font-size: 0.82rem;
+}
+
+.sidebar-artwork-facts dt {
+  color: var(--accent-gold);
+  font-weight: 600;
+  margin-bottom: 0.12rem;
+}
+
+.sidebar-artwork-facts dd {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.sidebar-artwork-works-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.sidebar-artwork-work-card {
+  padding: 0.75rem 0.65rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--border-gold) 32%, transparent);
+  background: color-mix(in srgb, var(--sidebar-bg) 92%, #f0e6d4);
+  border-radius: 2px;
+}
+
+.sidebar-artwork-work-card__title {
+  margin: 0.65rem 0 0;
+  font-size: 1.02rem;
+}
+
+.sidebar-artwork-work-card__title-en {
+  margin: 0.18rem 0 0.55rem;
+  font-size: 0.86rem;
+  opacity: 0.82;
+}
+
+.sidebar-artwork-trait-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.45rem;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-artwork-trait-tag {
+  font-size: 0.72rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 2px;
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 55%, transparent);
+  background: color-mix(in srgb, var(--accent-gold) 10%, var(--sidebar-bg));
+}
+
+.sidebar-artwork-artist-intro {
+  margin: 0.35rem 0 0.75rem;
+}

@@ -1,0 +1,175 @@
+@keyframes map-pin-float-y {
+  0%,
+  100% {
+    transform: translateY(-3px);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+.map-pin-float {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: map-pin-float-y var(--pin-float-duration, 4s) ease-in-out infinite;
+  animation-delay: var(--pin-float-delay, 0s);
+  will-change: transform;
+}
+
+.map-event-marker:hover .map-pin-float,
+.map-event-marker--selected .map-pin-float,
+.map-artwork-marker:hover .map-pin-float,
+.map-artwork-marker--selected .map-pin-float,
+.map-person-illustration-marker:hover .map-pin-float,
+.map-person-illustration-marker--selected .map-pin-float,
+.map-person-archive-marker:hover .map-pin-float,
+.map-person-archive-marker--selected .map-pin-float {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-pin-float {
+    animation: none;
+  }
+}
+
+.map-events-layer {
+  pointer-events: none;
+}
+
+.map-event-marker {
+  pointer-events: all;
+  cursor: pointer;
+  outline: none;
+}
+
+.map-event-marker__hit {
+  fill: transparent;
+  stroke: none;
+}
+
+.map-event-marker__stack {
+  pointer-events: none;
+  overflow: visible;
+}
+
+.map-event-marker__icon-wrap {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.25s ease, filter 0.25s ease, color 0.25s ease;
+  pointer-events: none;
+}
+
+.map-event-marker__icon-wrap--caravel,
+.map-event-marker__icon-wrap--sao-gabriel,
+.map-event-marker__icon-wrap--santa-maria {
+  color: #d7b777;
+}
+
+.map-event-marker:hover:not(.map-event-marker--selected) .map-event-marker__icon-wrap {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 3px color-mix(in srgb, #e8c36c 45%, transparent))
+    drop-shadow(0 0 7px color-mix(in srgb, #e8c36c 28%, transparent));
+}
+
+.map-event-marker--selected .map-event-marker__icon-wrap {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 2px color-mix(in srgb, #e8c36c 70%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, #e8c36c 50%, transparent))
+    drop-shadow(0 0 14px color-mix(in srgb, #e8c36c 32%, transparent));
+}
+
+.map-event-marker--selected .map-event-marker__icon-wrap--caravel,
+.map-event-marker--selected .map-event-marker__icon-wrap--sao-gabriel {
+  color: #e8c88a;
+}
+
+.map-person-illustration-marker {
+  pointer-events: all;
+  cursor: pointer;
+  outline: none;
+}
+
+.map-person-illustration-marker__stack {
+  pointer-events: none;
+  overflow: visible;
+}
+
+.map-person-illustration-marker__art-wrap {
+  transform-box: fill-box;
+  transform-origin: 0 0;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.map-person-illustration-marker:hover:not(.map-person-illustration-marker--selected)
+  .map-person-illustration-marker__art-wrap {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 3px color-mix(in srgb, #e8c36c 45%, transparent))
+    drop-shadow(0 0 7px color-mix(in srgb, #e8c36c 28%, transparent));
+}
+
+.map-person-illustration-marker--selected .map-person-illustration-marker__art-wrap {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 2px color-mix(in srgb, #e8c36c 70%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, #e8c36c 50%, transparent))
+    drop-shadow(0 0 14px color-mix(in srgb, #e8c36c 32%, transparent));
+}
+
+.map-artwork-marker {
+  pointer-events: all;
+  cursor: pointer;
+  outline: none;
+}
+
+.map-artwork-marker__stack {
+  pointer-events: none;
+  overflow: visible;
+}
+
+.map-artwork-marker__art-wrap {
+  transform-box: fill-box;
+  transform-origin: 0 0;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.map-artwork-marker:hover:not(.map-artwork-marker--selected) .map-artwork-marker__art-wrap {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 3px color-mix(in srgb, #e8c36c 45%, transparent))
+    drop-shadow(0 0 7px color-mix(in srgb, #e8c36c 28%, transparent));
+}
+
+.map-artwork-marker--selected .map-artwork-marker__art-wrap {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 2px color-mix(in srgb, #e8c36c 70%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, #e8c36c 50%, transparent))
+    drop-shadow(0 0 14px color-mix(in srgb, #e8c36c 32%, transparent));
+}
+
+.map-event-tooltips-layer {
+  pointer-events: none;
+}
+
+.map-event-marker__tooltip {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.map-event-marker__tooltip--visible {
+  opacity: 1;
+  transition: opacity 0.22s ease;
+}
+
+.map-event-marker__tooltip-bg {
+  fill: #4a2832;
+  stroke: var(--accent-gold);
+  stroke-width: 0.7;
+  rx: 3;
+  ry: 3;
+}
+
+.map-event-marker__tooltip-text {
+  font-family: var(--font-kr);
+  font-size: 9px;
+  fill: #f5f0e6;
+  text-anchor: middle;
+}

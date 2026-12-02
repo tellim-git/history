@@ -1,0 +1,134 @@
+.sidebar-person-archive-main-title {
+  margin: 8px 0 4px;
+  font-family: var(--font-kr);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-person-archive-main-title-en {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-person-archive-profile {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 12px;
+  align-items: start;
+  margin-top: 4px;
+}
+
+.sidebar-person-archive-portrait-figure {
+  margin: 0;
+  width: 72px;
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+.sidebar-person-archive-illustration-figure {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+.sidebar-person-archive-illustration-svg {
+  display: block;
+  overflow: visible;
+}
+
+.sidebar-person-archive-portrait-img {
+  display: block;
+  width: 72px;
+  height: 96px;
+  min-width: 72px;
+  min-height: 96px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1.5px solid var(--border-gold);
+  outline: 1px solid color-mix(in srgb, var(--accent-gold) 70%, #59432e);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #59432e 40%, transparent);
+  background: #1a1410;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sidebar-person-archive-name {
+  margin: 0 0 2px;
+  font-family: var(--font-kr);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-person-archive-name-en {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--sidebar-text-muted);
+}
+
+.sidebar-person-archive-facts {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.sidebar-person-archive-facts div {
+  margin-bottom: 6px;
+}
+
+.sidebar-person-archive-facts dt {
+  font-weight: 600;
+  color: var(--sidebar-text-muted);
+  font-size: 0.75rem;
+}
+
+.sidebar-person-archive-facts dd {
+  margin: 2px 0 0;
+  color: var(--sidebar-text-primary);
+}
+
+.sidebar-idea-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-idea-cards--stacked {
+  gap: 10px;
+}
+
+.sidebar-idea-cards--stacked .sidebar-idea-card {
+  background: color-mix(in srgb, var(--sidebar-bg) 82%, #5a6d8c 18%);
+}
+
+.sidebar-idea-card {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--sidebar-bg) 78%, #8a7d5c 22%);
+  border: 1px solid color-mix(in srgb, var(--border-gold) 55%, transparent);
+}
+
+.sidebar-idea-card__title {
+  margin: 0 0 6px;
+  font-family: var(--font-kr);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--sidebar-text-primary);
+}

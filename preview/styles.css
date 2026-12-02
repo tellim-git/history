@@ -1,0 +1,217 @@
+@import url("./era-decorations.css");
+
+:root {
+  --page-max-width: 1280px;
+  --page-padding-x: 48px;
+  --page-padding-y: 40px;
+  --map-sidebar-gap: 20px;
+  --map-ratio: 71%;
+  --sidebar-ratio: 29%;
+  --sidebar-radius: 12px;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-kr: "Noto Serif KR", serif;
+  --theme-transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease,
+    box-shadow 0.5s ease, fill 0.5s ease, stroke 0.5s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-kr);
+  background: var(--page-bg);
+  color: var(--text-primary);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.app-shell {
+  min-height: 100%;
+  padding: var(--page-padding-y) var(--page-padding-x);
+  max-width: calc(var(--page-max-width) + var(--page-padding-x) * 2);
+  margin: 0 auto;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  transition: var(--theme-transition);
+}
+
+.site-header {
+  margin-bottom: 28px;
+}
+
+body {
+  color: var(--text-primary, var(--title-color));
+}
+
+.year-timeline {
+  margin-bottom: 20px;
+  user-select: none;
+}
+
+.timeline-track {
+  position: relative;
+  width: 100%;
+  height: 32px;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.timeline-track.is-dragging {
+  cursor: grabbing;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--timeline-line);
+  transform: translateY(-50%);
+  transition: background-color 0.5s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.timeline-years {
+  position: relative;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  height: 100%;
+  align-items: center;
+  z-index: 1;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.timeline-year-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-family: inherit;
+  width: 100%;
+  min-width: 0;
+  justify-self: stretch;
+}
+
+.timeline-year-label {
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  color: var(--timeline-inactive);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  transition: color 0.5s ease, font-weight 0.35s ease;
+}
+
+.timeline-year-btn.is-active .timeline-year-label {
+  color: var(--timeline-active);
+  font-weight: 600;
+}
+
+.timeline-year-mark {
+  display: block;
+  width: 32px;
+  height: 2px;
+  background: transparent;
+  transition: background 0.5s ease, box-shadow 0.5s ease;
+}
+
+.timeline-year-btn.is-active .timeline-year-mark {
+  background: var(--accent-gold);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--accent-gold) 50%, transparent);
+}
+
+.main-row {
+  display: flex;
+  gap: var(--map-sidebar-gap);
+  align-items: stretch;
+}
+
+.map-column {
+  flex: 0 0 var(--map-ratio);
+  min-width: 0;
+}
+
+.sidebar-column {
+  flex: 0 0 var(--sidebar-ratio);
+  min-width: 0;
+  display: flex;
+}
+
+.europe-map-wrap {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  position: relative;
+  z-index: 0;
+}
+
+.europe-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.map-sea {
+  fill: var(--map-sea-fill);
+  transition: fill 0.5s ease;
+}
+
+.map-pins-layer {
+  pointer-events: none;
+}
+
+.map-pin__dot {
+  fill: var(--accent-gold);
+  stroke: var(--map-sea-fill);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+
+.map-pin__label {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 11px;
+  fill: var(--title-color);
+  stroke: var(--map-land-fill);
+  stroke-width: 3px;
+  paint-order: stroke fill;
+}
+
+.territory-land {
+  fill: var(--map-land-fill);
+  stroke: var(--map-border-stroke);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  paint-order: stroke fill;
+  transition: fill 0.5s ease, stroke 0.5s ease;
+}
+
+.history-sidebar {
+  flex: 1;
+  background: var(--sidebar-bg);
+  border-radius: var(--sidebar-radius);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  color: var(--sidebar-text-primary);
+  transition: var(--theme-transition);
+}
+
+.sidebar-content-slot {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}

@@ -1,0 +1,69 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-kr);
+  background: var(--page-bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.app-shell {
+  min-height: 100%;
+  padding: var(--page-padding-y) var(--page-padding-x);
+  max-width: calc(var(--page-max-width) + var(--page-padding-x) * 2);
+  margin: 0 auto;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  transition: var(--theme-transition);
+}
+
+.site-header {
+  margin-bottom: 28px;
+}
+
+/* Title typography — see yearPage.css */
+
+.main-row {
+  display: flex;
+  gap: var(--map-sidebar-gap);
+  align-items: stretch;
+  width: 100%;
+}
+
+.map-column {
+  flex: 0 0 var(--map-ratio);
+  min-width: 0;
+}
+
+.sidebar-column {
+  flex: 0 0 var(--sidebar-ratio);
+  min-width: 0;
+  display: flex;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 24px 20px;
+  }
+
+  .main-row {
+    flex-direction: column;
+  }
+
+  .map-column,
+  .sidebar-column {
+    flex: 1 1 auto;
+  }
+}

@@ -1,0 +1,104 @@
+.reformation-archive__title-ko {
+  font-family: var(--font-kr);
+  font-size: 17px;
+  font-weight: 600;
+  fill: #f3ede0;
+  stroke: #c9a15b;
+  stroke-width: 0.28;
+  paint-order: stroke fill;
+}
+
+.reformation-archive__title-en {
+  font-family: var(--font-display);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  fill: color-mix(in srgb, var(--accent-gold) 85%, #f3ede0);
+}
+
+.reformation-archive__title-rule {
+  stroke: var(--accent-gold);
+  stroke-width: 0.75;
+  opacity: 0.85;
+}
+
+.social-contract-archive .reformation-archive__title-ko {
+  fill: color-mix(in srgb, var(--accent-gold) 88%, #f8f4ec);
+  stroke: color-mix(in srgb, var(--accent-gold) 70%, #5a6d8c);
+}
+
+.social-contract-archive .reformation-archive__title-en {
+  fill: color-mix(in srgb, var(--accent-gold) 75%, #5a6d8c);
+}
+
+.social-contract-archive .reformation-archive__title-rule {
+  stroke: color-mix(in srgb, var(--accent-gold) 85%, #9aa4b0);
+}
+
+.social-contract-archive .map-person-archive-marker__name-ko {
+  fill: color-mix(in srgb, var(--text-primary) 92%, #f8f4ec);
+}
+
+.social-contract-archive .map-person-archive-marker__name-en {
+  fill: color-mix(in srgb, var(--accent-gold) 72%, #5a6d8c);
+}
+
+.map-person-archive-marker {
+  pointer-events: all;
+  cursor: pointer;
+  outline: none;
+}
+
+.map-person-archive-marker__column {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+}
+
+.map-person-archive-marker__medal {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform 0.25s ease,
+    filter 0.25s ease;
+}
+
+.map-person-archive-marker__labels {
+  pointer-events: none;
+}
+
+.map-person-archive-marker__name-ko {
+  font-family: var(--font-kr);
+  font-size: 9px;
+  font-weight: 600;
+  fill: #f3ede0;
+  text-anchor: middle;
+}
+
+.map-person-archive-marker__name-en {
+  font-family: var(--font-display);
+  font-size: 6.5px;
+  letter-spacing: 0.14em;
+  fill: color-mix(in srgb, var(--accent-gold) 80%, #f3ede0);
+  text-anchor: middle;
+}
+
+.map-person-archive-marker__name-country {
+  font-family: var(--font-kr);
+  font-size: 7px;
+  font-weight: 500;
+  fill: color-mix(in srgb, var(--accent-gold) 55%, #e8dcc8);
+  text-anchor: middle;
+}
+
+.map-person-archive-marker:hover:not(.map-person-archive-marker--selected) .map-person-archive-marker__medal {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 3px color-mix(in srgb, #e8c36c 45%, transparent))
+    drop-shadow(0 0 7px color-mix(in srgb, #e8c36c 28%, transparent));
+}
+
+.map-person-archive-marker--selected .map-person-archive-marker__medal {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 2px color-mix(in srgb, #e8c36c 70%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, #e8c36c 50%, transparent))
+    drop-shadow(0 0 14px color-mix(in srgb, #e8c36c 32%, transparent));
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EUROPEAN HISTORY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./year-page.css" />
+    <link rel="stylesheet" href="./map-event-markers.css" />
+    <link rel="stylesheet" href="./reformation-archive.css" />
+    <link rel="stylesheet" href="./voyage-routes.css" />
+    <link rel="stylesheet" href="./sidebar-panels.css" />
+  </head>
+  <body>
+    <div class="app-shell" id="app-shell">
+      <header class="site-header">
+        <div class="site-header__inner">
+          <p class="site-era-caption" id="site-era-caption">중세 왕실 기록 보관소</p>
+          <h1 class="site-title">EUROPEAN HISTORY</h1>
+          <p class="site-era-label" id="site-era-label" lang="en">Medieval Royal Archive</p>
+          <div class="site-header-ornament" aria-hidden></div>
+        </div>
+      </header>
+      <nav class="year-timeline" aria-label="연도 선택">
+        <div class="timeline-track" id="timeline-track">
+          <div class="timeline-line" id="timeline-line" aria-hidden></div>
+          <div class="timeline-years" id="timeline-years"></div>
+        </div>
+      </nav>
+      <div class="main-row">
+        <div class="map-column">
+          <div class="europe-map-frame">
+            <div class="europe-map-wrap">
+              <svg
+                id="europe-map"
+                class="europe-map"
+                role="img"
+                aria-label="서유럽·중유럽 지도"
+                preserveAspectRatio="xMidYMid meet"
+              ></svg>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar-column">
+          <aside class="history-sidebar" aria-label="역사 정보">
+            <div class="history-sidebar__scroll" id="sidebar-scroll"></div>
+          </aside>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

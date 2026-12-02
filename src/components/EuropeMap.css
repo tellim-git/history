@@ -1,0 +1,29 @@
+.europe-map-wrap {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  position: relative;
+  z-index: 0;
+}
+
+.europe-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  vertical-align: top;
+}
+
+.map-sea {
+  fill: var(--map-sea-fill);
+  transition: fill 0.5s ease;
+}
+
+.territory-land {
+  fill: var(--map-land-fill);
+  stroke: var(--map-border-stroke);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  paint-order: stroke fill;
+  transition: fill 0.5s ease, stroke 0.5s ease;
+  shape-rendering: geometricPrecision;
+}

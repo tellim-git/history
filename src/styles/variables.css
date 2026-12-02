@@ -1,0 +1,40 @@
+:root {
+  --page-max-width: 1280px;
+  --page-padding-x: 48px;
+  --page-padding-y: 40px;
+
+  --map-sidebar-gap: 20px;
+  --map-ratio: 71%;
+  --sidebar-ratio: 29%;
+
+  --sidebar-radius: 12px;
+
+  --font-display: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --font-latin: "Cormorant Garamond", Georgia, serif;
+  --font-kr: "Noto Serif KR", "Batang", serif;
+
+  /* Defaults until year theme applies (1400) */
+  --page-bg: #281c20;
+  --sidebar-bg: #eee3ca;
+  --text-primary: #57303a;
+  --text-secondary: #6a4550;
+  --text-muted: #8a6570;
+  --accent-gold: #aa8951;
+  --border-gold: #aa8951;
+  --border-inner: #c9b28a;
+  --divider: #d4c4a8;
+  --timeline-line: #5c4048;
+  --timeline-active: #e8dcc8;
+  --timeline-inactive: #8a6f78;
+  --map-land-fill: #e8d9b8;
+  --map-sea-fill: #3d3038;
+  --map-border-stroke: #9a7d52;
+  --map-coast-stroke: #8a7048;
+  --map-frame-outer: #aa8951;
+  --map-frame-inner: #6b5432;
+  --sidebar-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --placeholder-fill: #dfd2b8;
+  --ornament-opacity: 0.55;
+  --theme-transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease,
+    box-shadow 0.5s ease, fill 0.5s ease, stroke 0.5s ease;
+}

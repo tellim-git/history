@@ -1,0 +1,141 @@
+.sidebar-artwork-gold-frame {
+  padding: 7px;
+  border-radius: 2px;
+  background: linear-gradient(145deg, #e2c88e 0%, #c5a063 42%, #9a7a42 100%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, #f5e6c8 65%, transparent),
+    0 2px 8px rgba(32, 22, 16, 0.2);
+}
+
+.sidebar-artwork-gold-frame--baroque {
+  background: linear-gradient(145deg, #c9a24e 0%, #b08a3c 40%, #6e5528 100%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, #d4b060 50%, transparent),
+    0 3px 10px rgba(20, 14, 10, 0.28);
+}
+
+.sidebar-artwork-gold-frame--rococo {
+  background: linear-gradient(145deg, #f0e6c8 0%, #d4b878 42%, #b89a58 100%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, #f5ecd8 72%, transparent),
+    inset 0 0 0 4px color-mix(in srgb, #e8d4a8 35%, transparent),
+    0 2px 9px rgba(36, 28, 20, 0.22);
+}
+
+.sidebar-artwork-gold-frame__mat {
+  padding: 4px;
+  background: linear-gradient(180deg, #2a2218, #1a1410);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #c5a063 45%, transparent);
+}
+
+.sidebar-artwork-gold-frame__img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #14100c;
+}
+
+.sidebar-artwork-frame-figure,
+.sidebar-artwork-sculpture-figure {
+  margin: 0.4rem 0 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-artwork-sculpture-img {
+  display: block;
+  width: min(72%, 220px);
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.sidebar-artwork-sculpture-pedestal {
+  display: block;
+  width: min(56%, 160px);
+  height: 10px;
+  margin-top: 6px;
+  background: linear-gradient(180deg, #f3ede0, #e0d6c8);
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 55%, #8a7058);
+  border-radius: 1px;
+  box-shadow: 0 2px 4px rgba(32, 22, 16, 0.15);
+}
+
+.sidebar-artwork-facts {
+  display: grid;
+  gap: 0.45rem 0.75rem;
+  margin: 0.35rem 0 0;
+  font-size: 0.82rem;
+}
+
+.sidebar-artwork-facts dt {
+  font-family: var(--font-kr);
+  color: var(--accent-gold);
+  font-weight: 600;
+  margin-bottom: 0.12rem;
+}
+
+.sidebar-artwork-facts dd {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.sidebar-artwork-facts--artist {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-artwork-artist-intro {
+  margin: 0.35rem 0 0.75rem;
+}
+
+.sidebar-artwork-works-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.sidebar-artwork-work-card {
+  padding: 0.75rem 0.65rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 32%, transparent);
+  background: color-mix(in srgb, var(--sidebar-bg) 92%, #f0e6d4);
+  border-radius: 2px;
+}
+
+.sidebar-artwork-work-card__title {
+  margin: 0.65rem 0 0;
+  font-family: var(--font-kr);
+  font-size: 1.02rem;
+}
+
+.sidebar-artwork-work-card__title-en {
+  margin: 0.18rem 0 0.55rem;
+  font-size: 0.86rem;
+  opacity: 0.82;
+}
+
+.sidebar-section-heading--inset {
+  margin-top: 0.5rem;
+}
+
+.sidebar-artwork-trait-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.45rem;
+  margin-bottom: 0.25rem;
+}
+
+.sidebar-artwork-trait-tag {
+  font-family: var(--font-kr);
+  font-size: 0.72rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 2px;
+  border: 1px solid color-mix(in srgb, var(--accent-gold) 55%, transparent);
+  background: color-mix(in srgb, var(--accent-gold) 10%, var(--sidebar-bg));
+  color: color-mix(in srgb, var(--text-primary) 90%, #5c4030);
+  letter-spacing: 0.02em;
+}
+
+.map-artwork-marker__art-wrap .artwork-map-icon--sculpture image {
+  filter: contrast(1.02) saturate(1.05);
+}

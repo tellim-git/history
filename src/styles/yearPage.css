@@ -1,0 +1,103 @@
+.site-header__inner {
+  max-width: 100%;
+}
+
+.site-era-caption {
+  margin: 0 0 6px;
+  font-family: var(--font-kr);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--era-caption-color);
+  transition: var(--theme-transition);
+}
+
+.site-title {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  margin: 0 0 4px;
+  color: var(--title-color);
+  transition: var(--theme-transition);
+}
+
+.site-era-label {
+  margin: 0 0 12px;
+  font-family: var(--font-latin);
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: var(--era-caption-color);
+  opacity: 0.92;
+  transition: var(--theme-transition);
+}
+
+.site-header-ornament {
+  height: 1px;
+  width: min(100%, 420px);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-gold) 18%,
+    var(--accent-gold) 50%,
+    var(--border-gold) 82%,
+    transparent
+  );
+  opacity: 0.85;
+  transition: opacity 0.55s ease, background 0.5s ease;
+  position: relative;
+}
+
+.site-header-ornament::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--accent-gold);
+  background: var(--page-bg);
+  transition: var(--theme-transition);
+}
+
+/* Year-specific page accents (layout unchanged) */
+.app-shell[data-year="1400"] .site-header-ornament::before {
+  content: "+";
+  position: absolute;
+  left: 22%;
+  top: -10px;
+  font-family: var(--font-display);
+  font-size: 0.625rem;
+  color: var(--accent-gold);
+  opacity: 0.6;
+}
+
+.app-shell[data-year="1500"] .site-header-ornament {
+  width: min(100%, 480px);
+}
+
+.app-shell[data-year="1500"] .site-header-ornament::before,
+.app-shell[data-year="1500"] .site-header-ornament::after {
+  box-shadow: 0 0 0 12px color-mix(in srgb, var(--accent-gold) 8%, transparent);
+}
+
+.app-shell[data-year="1600"] .site-era-caption {
+  font-size: 0.875rem;
+  letter-spacing: 0.16em;
+}
+
+.app-shell[data-year="1600"] .site-title {
+  font-size: 1.25rem;
+}
+
+.app-shell[data-year="1700"] .site-header-ornament::after {
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.app-shell[data-year="1700"] .year-timeline {
+  padding-bottom: 2px;
+}

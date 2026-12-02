@@ -1,0 +1,15 @@
+.map-voyage-routes {
+  pointer-events: none;
+}
+
+.map-voyage-route {
+  fill: none;
+  stroke: #fff5e4;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 5 7;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
