@@ -49,12 +49,12 @@ export function RococoIconFrame({ size, className, children }: RococoIconFramePr
       <defs>
         <linearGradient id={`${uid}-ivory`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#FFFDF8" />
-          <stop offset="50%" stopColor={ROCOCCO_ICON.ivory} />
+          <stop offset="50%" stopColor={ROCOCO_ICON.ivory} />
           <stop offset="100%" stopColor="#E8E0D4" />
         </linearGradient>
         <linearGradient id={`${uid}-gold`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#F2E4B8" />
-          <stop offset="45%" stopColor={ROCOCCO_ICON.gold} />
+          <stop offset="45%" stopColor={ROCOCO_ICON.gold} />
           <stop offset="100%" stopColor="#A88848" />
         </linearGradient>
         <linearGradient id={`${uid}-goldLight`} x1="0%" y1="0%" x2="0%" y2="100%">
@@ -63,21 +63,21 @@ export function RococoIconFrame({ size, className, children }: RococoIconFramePr
         </linearGradient>
         <linearGradient id={`${uid}-silver`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#E8ECEF" />
-          <stop offset="50%" stopColor={ROCOCCO_ICON.silver} />
-          <stop offset="100%" stopColor={ROCOCCO_ICON.silverDeep} />
+          <stop offset="50%" stopColor={ROCOCO_ICON.silver} />
+          <stop offset="100%" stopColor={ROCOCO_ICON.silverDeep} />
         </linearGradient>
         <linearGradient id={`${uid}-blueMuted`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#7A8FA8" />
-          <stop offset="55%" stopColor={ROCOCCO_ICON.blueMuted} />
-          <stop offset="100%" stopColor={ROCOCCO_ICON.blueDeep} />
+          <stop offset="55%" stopColor={ROCOCO_ICON.blueMuted} />
+          <stop offset="100%" stopColor={ROCOCO_ICON.blueDeep} />
         </linearGradient>
         <linearGradient id={`${uid}-burgundy`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#A85058" />
-          <stop offset="100%" stopColor={ROCOCCO_ICON.burgundyVelvet} />
+          <stop offset="100%" stopColor={ROCOCO_ICON.burgundyVelvet} />
         </linearGradient>
         <radialGradient id={`${uid}-navy`} cx="35%" cy="30%" r="70%">
           <stop offset="0%" stopColor="#5A6D8C" />
-          <stop offset="100%" stopColor={ROCOCCO_ICON.blueDeep} />
+          <stop offset="100%" stopColor={ROCOCO_ICON.blueDeep} />
         </radialGradient>
       </defs>
       {children(paint)}

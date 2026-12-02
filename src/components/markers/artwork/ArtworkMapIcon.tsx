@@ -172,7 +172,7 @@ function VermeerPin({ uid, palette }: DrawProps) {
 }
 
 function BoucherPin({ uid, palette, frameStyle }: DrawProps) {
-  const src = artworkPublicSrc(ROCOCCO_ARTWORK_IMAGES["boucher-pompadour"].main);
+  const src = artworkPublicSrc(ROCOCO_ARTWORK_IMAGES["boucher-pompadour"].main);
   return (
     <FramedImage
       x={2}
@@ -188,7 +188,7 @@ function BoucherPin({ uid, palette, frameStyle }: DrawProps) {
 }
 
 function FragonardPin({ uid, palette, frameStyle }: DrawProps) {
-  const src = artworkPublicSrc(ROCOCCO_ARTWORK_IMAGES["fragonard-swing"].main);
+  const src = artworkPublicSrc(ROCOCO_ARTWORK_IMAGES["fragonard-swing"].main);
   return (
     <FramedImage
       x={2}
@@ -204,7 +204,7 @@ function FragonardPin({ uid, palette, frameStyle }: DrawProps) {
 }
 
 function DavidPin({ uid, palette, frameStyle }: DrawProps) {
-  const src = artworkPublicSrc(ROCOCCO_ARTWORK_IMAGES["david-napoleon-alps"].main);
+  const src = artworkPublicSrc(ROCOCO_ARTWORK_IMAGES["david-napoleon-alps"].main);
   return (
     <FramedImage
       x={2}

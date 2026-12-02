@@ -1,6 +1,5 @@
 import { SHIP_DISPLAY_SIZE } from "./shipDisplay";
 import {
-  HERALDIC_ROSE_CENTER,
   HERALDIC_ROSE_PETALS,
   ROSE_GOLD,
   ROSE_IVORY,

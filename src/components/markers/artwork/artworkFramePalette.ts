@@ -40,6 +40,6 @@ const ROCOCO_PIN_IDS = new Set(["boucher-pompadour", "fragonard-swing", "david-n
 
 export function frameStyleForPinId(pinId: string): ArtworkFrameStyle {
   if (BAROQUE_PIN_IDS.has(pinId)) return "baroque";
-  if (ROCOCCO_PIN_IDS.has(pinId)) return "rococo";
+  if (ROCOCO_PIN_IDS.has(pinId)) return "rococo";
   return "renaissance";
 }
